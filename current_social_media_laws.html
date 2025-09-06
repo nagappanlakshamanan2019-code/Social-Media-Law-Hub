@@ -1,0 +1,161 @@
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #1173d4;
+        --secondary-color: #f0f2f4;
+        --text-primary: #111418;
+        --text-secondary: #617589;
+      }
+      .accordion-item[open] .accordion-content {
+        max-height: 1000px;
+        transition: max-height 0.5s ease-in-out;
+      }
+      .accordion-item .accordion-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease-in-out;
+      }
+    </style>
+</head>
+<body class="bg-white" style='font-family: "Work Sans", "Noto Sans", sans-serif;'>
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-gray-200 px-10 py-4">
+<div class="flex items-center gap-8">
+<a class="flex items-center gap-3 text-2xl font-bold text-[var(--text-primary)]" href="#">
+<svg class="h-8 w-8 text-[var(--primary-color)]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+<span>Digital Law Hub</span>
+</a>
+<nav class="flex items-center gap-6">
+<a class="text-base font-medium text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors" href="#">Home</a>
+<a class="text-base font-bold text-[var(--primary-color)]" href="#">Social Media Laws</a>
+<a class="text-base font-medium text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors" href="#">Case Studies</a>
+<a class="text-base font-medium text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors" href="#">Awareness</a>
+<a class="text-base font-medium text-[var(--text-primary)] hover:text-[var(--primary-color)] transition-colors" href="#">Resources</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 rounded-full hover:bg-[var(--secondary-color)] transition-colors">
+<span class="material-symbols-outlined text-[var(--text-primary)]"> search </span>
+</button>
+<button class="p-2 rounded-full hover:bg-[var(--secondary-color)] transition-colors">
+<span class="material-symbols-outlined text-[var(--text-primary)]"> notifications </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDp9mF8pZ3UlkFEcLg3gHw4CJOvwF51F2JoXsWAuUtGQgktgydf-Gmph1-A4KI35wwucIfE5jOjRbgRxs7GQVDTh0zE-z7_93wdXBAhUiRuSXI0_uwenc0ucswUaUclhETkK4-9L4NwXFZqoF_HulIaeKQebZ6vNvWjxl30xsg1q9vTIRDPc3gJXpjs-_P5lPy5Cg0s9bb9GBqZg5JiA8ymSMf1fKYaxr5Wq9Z3UKQf3R3fsx512_pJZtN-q6vZ0UTP8VZniAA5Z60");'></div>
+</div>
+</header>
+<main class="flex-1 bg-slate-50">
+<div class="container mx-auto px-4 py-12">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-12">
+<h1 class="text-5xl font-bold text-[var(--text-primary)] tracking-tighter mb-4">Social Media Laws in India</h1>
+<p class="text-lg text-[var(--text-secondary)] max-w-3xl mx-auto">
+                  Explore the current legal framework governing social media platforms and user conduct in India. Stay informed about your rights and responsibilities online.
+                </p>
+</div>
+<div class="mb-12">
+<label class="relative">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-[var(--text-secondary)]"> search </span>
+<input class="form-input w-full rounded-md border-gray-300 bg-white h-14 pl-12 pr-4 text-base text-[var(--text-primary)] placeholder:text-[var(--text-secondary)] focus:ring-[var(--primary-color)] focus:border-[var(--primary-color)]" placeholder="Search within Social Media Laws (e.g., Section 79, Defamation)" type="search"/>
+</label>
+</div>
+<div class="space-y-8">
+<div class="space-y-4">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] tracking-tight">Information Technology Act, 2000</h2>
+<div class="border rounded-md bg-white shadow-sm">
+<details class="accordion-item group">
+<summary class="flex cursor-pointer items-center justify-between p-4 list-none">
+<span class="text-lg font-medium text-[var(--text-primary)]">Section 79: Intermediary Liability</span>
+<span class="material-symbols-outlined text-[var(--text-secondary)] group-open:rotate-180 transition-transform"> expand_more </span>
+</summary>
+<div class="accordion-content px-4 pb-4">
+<p class="text-[var(--text-secondary)]">
+                          This section outlines the liability of intermediaries, such as social media platforms, for content posted by users. It provides a 'safe harbor' from liability under certain conditions, including compliance with government directives and due diligence in removing unlawful content.
+                        </p>
+</div>
+</details>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] tracking-tight">
+                    Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021
+                  </h2>
+<div class="border rounded-md bg-white shadow-sm">
+<details class="accordion-item group">
+<summary class="flex cursor-pointer items-center justify-between p-4 list-none">
+<span class="text-lg font-medium text-[var(--text-primary)]">Key Provisions</span>
+<span class="material-symbols-outlined text-[var(--text-secondary)] group-open:rotate-180 transition-transform"> expand_more </span>
+</summary>
+<div class="accordion-content px-4 pb-4">
+<p class="text-[var(--text-secondary)]">
+                          These rules introduce stricter regulations for social media intermediaries, requiring them to appoint grievance officers, establish mechanisms for content removal, and comply with takedown requests from authorities. They also mandate proactive monitoring and filtering of content.
+                        </p>
+</div>
+</details>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] tracking-tight">Indian Penal Code (IPC)</h2>
+<div class="border rounded-md bg-white shadow-sm">
+<details class="accordion-item group">
+<summary class="flex cursor-pointer items-center justify-between p-4 list-none">
+<span class="text-lg font-medium text-[var(--text-primary)]">Relevant Sections</span>
+<span class="material-symbols-outlined text-[var(--text-secondary)] group-open:rotate-180 transition-transform"> expand_more </span>
+</summary>
+<div class="accordion-content px-4 pb-4">
+<p class="text-[var(--text-secondary)]">
+                          Several sections of the IPC are applicable to online activities, including those related to defamation (Section 499), obscenity (Section 292), and promoting enmity between different groups (Section 153A). These provisions can be invoked for content posted on social media platforms.
+                        </p>
+</div>
+</details>
+</div>
+</div>
+<div class="space-y-4">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] tracking-tight">Copyright Act, 1957</h2>
+<div class="border rounded-md bg-white shadow-sm">
+<details class="accordion-item group">
+<summary class="flex cursor-pointer items-center justify-between p-4 list-none">
+<span class="text-lg font-medium text-[var(--text-primary)]">Copyright Infringement</span>
+<span class="material-symbols-outlined text-[var(--text-secondary)] group-open:rotate-180 transition-transform"> expand_more </span>
+</summary>
+<div class="accordion-content px-4 pb-4">
+<p class="text-[var(--text-secondary)]">
+                          This act protects original works, including literary, dramatic, musical, and artistic creations. Posting copyrighted material on social media without permission can lead to legal action. The act also addresses fair use and exceptions to copyright.
+                        </p>
+</div>
+</details>
+</div>
+</div>
+<div class="space-y-6 pt-8">
+<h2 class="text-3xl font-bold text-center text-[var(--text-primary)] tracking-tight">Infographic: Social Media Law Overview</h2>
+<div class="w-full aspect-[16/9] rounded-md overflow-hidden shadow-lg">
+<div class="w-full h-full grid grid-cols-3 gap-2">
+<div class="bg-cover bg-center col-span-1 h-full" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA5UI40gXspsGBe77U2oYcaS77QGifR_tOMEtho7p_O9Zs8u7o-qv4egltLzHLZOoZW_Sc-GANI0tQk9eWuYViA44bevItgi2RTqXUtipzncKdmYRH7yd6KpEbGNhSHFJb0X6qhv6o98F2NITTCZqsUURbVwaTBzCPz_q3jCnoOoilYUy6Iw71cWWBB28Bolhte9974Z8j-XGg7HBEJ1FoyQhAsmwSWndJpifDHbs_UGLV8CYLn5uryhusMtyk6-Tk5bGfr07yjlRk");'></div>
+<div class="bg-cover bg-center col-span-2 h-full" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuALldMdR80IzBeoTTDKZraSJ53TCp3_UzsokG_GSYgMW9LtEFAY3q7DIaEpvdBd07_nHNY5nU6miAVB89BkaTgeHYnUNJp7vbr1w6VjuXpVVferA41ADIrPLKmqomuowjilDnyTi6A7OF9AWpFFsinlvdEjfWo8BrwX_c1vOdW-eqwrVMU46HfFXhhD47q2ZumRgBByIF_vdl57movGOEknBlGWRkhhPKr0TolRTg2rjkvvRuvOLZe-QR7AQVvMs0qZ7w-nfVtpk-Y");'></div>
+</div>
+</div>
+</div>
+<div class="text-center pt-12">
+<h2 class="text-3xl font-bold text-[var(--text-primary)] tracking-tight mb-4">Downloadable Resources</h2>
+<button class="inline-flex items-center justify-center rounded-md h-12 px-6 bg-[var(--primary-color)] text-white text-base font-bold leading-normal tracking-wide shadow-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 transition-all">
+<span class="material-symbols-outlined mr-2"> download </span>
+<span>Download Summary of Social Media Laws</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+
+</body></html>
